@@ -83,6 +83,15 @@ video {
   padding: 2%;
 }
 
+.App {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 5%;
+  background-color: #262a2b;
+}
+
 .products {
   display: flex;
   gap: 12px;
