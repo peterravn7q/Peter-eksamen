@@ -1,24 +1,92 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
 * {
-    padding: 0%;
-    margin: 0%;
-    box-sizing: border-box;
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
 }
 
 header {
   background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 2%;
+  padding-right: 2%;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  z-index: 9999;
+  box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.1);
+  font-size: 120%;
+}
+
+header .logo-link img {
+  max-width: 100px;
+  width: 100%;
+  height: 50px;
+  width: auto;
+  margin-left: 2%;
+}
+
+header a {
+  color: black;
+  text-decoration: none;
+  padding: 0;
+  white-space: nowrap;
+}
+
+header .navigation {
+  display: flex;
+  gap: 1rem;
+  margin-right: auto;
+}
+
+header .some-links {
+  display: flex;
+  gap: 1rem;
+  margin-right: 2%;
+}
+
+header .dropdown-container {
+  position: relative;
+}
+
+header .dropdown-trigger {
+  border: none;
+  background: none;
+  font-size: 150%;
+  padding-left: 2%;
+  padding-right: 2%;
+}
+
+header .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #fff;
+  padding: 0.5rem;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+header .dropdown-container:hover .dropdown-content {
+  display: flex;
 }
 
 body {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   background-color: #f5f5f5;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  color: #262a2b; 
+  color: #262a2b;
   scroll-behavior: smooth;
 }
 
-navbar {
+/* navbar {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -32,7 +100,8 @@ navbar {
   z-index: 9999;
   box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.10);
   font-size: 120%;
-}
+} */
+
 #textlink {
   display: flex;
   flex-direction: row;
@@ -40,7 +109,6 @@ navbar {
   justify-content: start;
   gap: 3%;
   width: 45%;
-
 }
 #textlink a {
   color: black;
@@ -52,21 +120,67 @@ navbar {
   text-decoration: underline;
 }
 #textlink img {
-  width: 40%;
+  width: 100%;
+  max-width: 100px;
   height: auto;
   padding: 0;
 }
 
+.navicon {
+  border: none;
+  background: none;
+  font-size: 150%;
+  padding-left: 2%;
+  padding-right: 2%;
+}
+.dropdowns {
+  position: relative;
+  display: inline-block;
+}
+.dropdowns:hover {
+  cursor: pointer;
+}
+/* #userdrop,
+#searchdrop {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: auto;
+  border: 1px solid black;
+  background-color: white;
+  font-size: 120%;
+  display: flex;
+  flex-direction: column;
+  padding: 1%;
+  z-index: 1;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+
+  transition:
+    opacity 0.3s ease-in,
+    transform 0.3s ease-in,
+    visibility 0.3s ease-in;
+} */
+/* .dropdowns:hover #userdrop,
+.dropdowns:hover #searchdrop {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+} */
 
 video {
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.50);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+  z-index: -1;
+  position: relative;
+  top: 0;
 }
 #hero-text {
-  position: fixed;
+  position: absolute;
   display: flex;
   flex-direction: column;
   justify-content: start;
-
 }
 
 .feat {
@@ -75,6 +189,11 @@ video {
   align-items: center;
   justify-content: space-evenly;
   margin: 5%;
+}
+.feat h2 {
+  font-size: 225%;
+  font-weight: bold;
+  margin-bottom: 2%;
 }
 .pointFeat {
   display: flex;
@@ -90,6 +209,34 @@ video {
   justify-content: space-evenly;
   padding: 5%;
   background-color: #262a2b;
+}
+.appText {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 2%;
+  color: white;
+  margin-right: 10%;
+}
+.appText h2 {
+  font-size: 250%;
+  font-weight: bold;
+  margin-bottom: 2%;
+}
+.appText p {
+  font-size: 100%;
+  margin-top: 2%;
+  padding: 5%;
+}
+#appBtn {
+  padding: 2% 5% 2% 5%;
+  color: black;
+  background-color: #98af7a;
+  border: none;
+  border-radius: 25px;
+  font-size: 100%;
+  font-weight: bold;
+  cursor: pointer;
 }
 
 .products {
@@ -124,7 +271,7 @@ video {
   display: flex;
   justify-content: space-between;
   flex-direction: row;
-  color:black;
+  color: black;
 }
 
 #buy-btn {
@@ -151,7 +298,6 @@ video {
   justify-content: center;
   align-items: center;
   margin-bottom: 50px;
-
 }
 .app-sec {
   position: relative;
@@ -167,7 +313,6 @@ video {
   border-radius: 8px;
   display: flex;
   object-fit: cover;
-  
 }
 .cycle-pic img {
   height: 100%;
@@ -198,33 +343,32 @@ video {
   font-size: 24px;
   font-weight: bold;
 }
-  
+
 #app-mockup {
   position: absolute;
   margin-left: 830px;
   margin-top: 40px;
   filter: drop-shadow(10px 10px 10px black);
 }
-.Newsletter{
-text-align: center;
-background-color: #ffffff;
-font-size: 40px;
-padding: 20px;
+.Newsletter {
+  text-align: center;
+  background-color: #ffffff;
+  font-size: 40px;
+  padding: 20px;
 }
 
-#nyheder{
-font-size: 20px;
-text-align: center;
-
+#nyheder {
+  font-size: 20px;
+  text-align: center;
 }
 
-#underbud{
+#underbud {
   font-size: 20px;
   padding: 10px;
 }
 
 #tilmeld {
-align-self: flex-end;
+  align-self: flex-end;
   margin-top: auto;
   padding: 2px 20px;
   border: 1px solid #555;
@@ -232,13 +376,13 @@ align-self: flex-end;
   color: black;
   text-decoration: none;
   font-size: 20px;
-  font-weight:lighter;
+  font-weight: lighter;
   cursor: pointer;
 }
 
 footer {
   background-color: white;
-  color:black;
+  color: black;
   padding: 20px;
   text-align: center;
   margin-top: 0px;
@@ -254,7 +398,9 @@ footer {
 }
 
 footer button {
-  font-family: Helvetica, Neue sans-serif;
+  font-family:
+    Helvetica,
+    Neue sans-serif;
   background-color: #ffffff;
   color: black;
   padding: 10px 20px;
@@ -262,14 +408,12 @@ footer button {
   border-radius: 5px;
   cursor: no-drop;
 }
-.discount {    
-background-color: #000000;
-color: #f9f9f9;
-position: fixed;
-right: 1px;
-top: 50%;
-text-orientation: mixed;
-writing-mode: vertical-rl;
+.discount {
+  background-color: #000000;
+  color: #f9f9f9;
+  position: fixed;
+  right: 1px;
+  top: 50%;
+  text-orientation: mixed;
+  writing-mode: vertical-rl;
 }
-
-

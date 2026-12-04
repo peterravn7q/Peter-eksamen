@@ -1,107 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PULSE Athletics</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/x-iccon" href="img/logo-icon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-</head>
-<!-- # med et ord fungere som "placeholder" for et link-->
-<header>
-    <navbar>
-        <div id="textlink">
-            <a href="index.html"><img id="logo" src="img/pulse-logo.svg" alt="Pulse Core Logo"></a>
-            <a href="#produkter">PRODUKTER</a>
-            <a href="#app">APP</a>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/x-iccon" href="img/logo-icon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- # med et ord fungere som "placeholder" for et link-->
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/pulse-logo.svg" alt="Pulse Core Logo" />
+      </a>
+      <nav class="navigation">
+        <a href="#produkter">PRODUKTER</a>
+        <a href="#app">APP</a>
+      </nav>
+      <div class="some-links">
+        <div class="dropdown-container">
+          <button id="userDropdown" class="dropdown-trigger">
+            <i class="fa-regular fa-user"></i>
+          </button>
+          <div id="userdrop" class="dropdown-content">
+            <a href="#konto"><i class="fa-regular fa-user"></i>Min Konto</a>
+            <a href="#ordre"><i class="fa-regular fa-truck"></i>Ordrestatus</a>
+          </div>
         </div>
-        <div id="dropdowns">
-            <button id="userDropdown" class="navicon"><i class="fa-regular fa-user"></i></button>
-                <div id="userdrop">
-                    <a href="#konto"><i class="fa-regular fa-user"></i>Min Konto</a>
-                    <a href="#ordre"><i class="fa-regular fa-truck"></i>Ordrestatus</a>
-                </div>
-            <button id="searchDropdown" class="navicon"><i class="fa-solid fa-magnifying-glass"></i></button>
-                <div is="searchdrop">
-                    <input type="text" placeholder="Søg...">
-                </div>
-            <button id="cart" class="navicon"><i class="fa-solid fa-cart-shopping"></i></button>
+        <div class="dropdown-container">
+          <button id="searchDropdown" class="dropdown-trigger">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <div id="searchdrop" class="dropdown-content">
+            <input type="text" placeholder="Søg..." />
+          </div>
         </div>
-    </navbar>
-    <br>
-</header>
-<body>
-    <secton class="hero">
-        <video width="100%" autoplay muted loop>
-            <source src="vid/videoV3.mp4" type="video/mp4">
-        </video>
-        <article class="hero-text">
-            <p>Pulse Core &middot; SMARTWATCHES</p>
-            <h1>Find din rytme</h1>
-            <p>Mærk din hverdag. Mærk din performance. Find det smartwatch der passer til dig</p>
-            <button id="heroBtn">Find dit ur</button>
-        </article>
-    </secton>
+
+        <button id="cart" class="navicon">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <video width="100%" autoplay muted loop>
+        <source src="vid/videoV3.mp4" type="video/mp4" />
+      </video>
+      <article class="hero-text">
+        <p>Pulse Core &middot; SMARTWATCHES</p>
+        <h1>Find din rytme</h1>
+        <p>
+          Mærk din hverdag. Mærk din performance. Find det smartwatch der passer
+          til dig
+        </p>
+        <button id="heroBtn">Find dit ur</button>
+      </article>
+    </section>
     <section class="feat">
-        <article class="featText">
-            <h2>Mere end et ur.<br>Mere dig.</h2>
-        </article>
-        <article class="pointFeat">
-            <p>01</p>
-            <h3>Bevægelse</h3>
-            <p>Plads til dit tempo</p>
-        </article>
-        <article class="pointFeat">
-            <p>02</p>
-            <h3>indsigt</h3>
-            <p>Lær din rytme at kende</p>
-        </article>
-        <article class="pointFeat">
-            <p>03</p>
-            <h3>Hverdag</h3>
-            <p>Altid lige ved hånden</p>
-        </article>
+      <article class="featText">
+        <h2>Mere end et ur.<br />Mere dig.</h2>
+      </article>
+      <article class="pointFeat">
+        <p>01</p>
+        <h3>Bevægelse</h3>
+        <p>Plads til dit tempo</p>
+      </article>
+      <article class="pointFeat">
+        <p>02</p>
+        <h3>indsigt</h3>
+        <p>Lær din rytme at kende</p>
+      </article>
+      <article class="pointFeat">
+        <p>03</p>
+        <h3>Hverdag</h3>
+        <p>Altid lige ved hånden</p>
+      </article>
     </section>
     <section class="App">
-        <article class="appText">
-            <h2>Din hverdag. I bedre balance</h2>
-            <p>Gør dine bevægelser til indsigt. MEd Pulse App får du et enkelt overblik over din aktivitet og din puls - så du kan følge din egen udvikling.</p>
-            <button id="appBtn">Udforsk Appen</button>
-            <hr>
-        </article>
-        <img id="appPic" src="img/pulse-app.svg" alt="Pulse App">
+      <article class="appText">
+        <h2>Din hverdag. I bedre balance</h2>
+        <p>
+          Gør dine bevægelser til indsigt. MEd Pulse App får du et enkelt
+          overblik over din aktivitet og din puls - så du kan følge din egen
+          udvikling.
+        </p>
+        <button id="appBtn">Udforsk Appen</button>
+      </article>
+      <img id="appPic" src="img/pulse-app.svg" alt="Pulse App" />
     </section>
     <section class="products">
-        <section class="item">
-            <img src="img/core-green-new.png" alt="Pulse Core Green">
+      <section class="item">
+        <img src="img/core-green-new.png" alt="Pulse Core Green" />
         <section class="product-info">
-            <h4>Pulse Core Steel Gray</h4>
-            <button id="buy-btn">KØB</button>
+          <h4>Pulse Core Steel Gray</h4>
+          <button id="buy-btn">KØB</button>
         </section>
-    </section>
-    <section class="item">
-        <img src="img/core-grey-new.png" alt="Pulse Core Grey">
+      </section>
+      <section class="item">
+        <img src="img/core-grey-new.png" alt="Pulse Core Grey" />
         <section class="product-info">
-            <h4>Pulse Core Forest Green</h4>
-            <button id="buy-btn">KØB</button>
+          <h4>Pulse Core Forest Green</h4>
+          <button id="buy-btn">KØB</button>
         </section>
-    </section>
-    <section class="item">
-        <img src="img/core-black-new.png" alt="Pulse Core Charcoal">
+      </section>
+      <section class="item">
+        <img src="img/core-black-new.png" alt="Pulse Core Charcoal" />
         <section class="product-info">
-
-            <h4>Pulse Core Charcoal Black</h4>
-            <button id="buy-btn">KØB</button>
-
+          <h4>Pulse Core Charcoal Black</h4>
+          <button id="buy-btn">KØB</button>
         </section>
+      </section>
     </section>
-</section>
 
-
-
-<footer id="footer">
-</footer>
-<script src="js/script.js"></script>
-</body>
+    <footer id="footer"></footer>
+    <script src="js/script.js"></script>
+  </body>
 </html>
