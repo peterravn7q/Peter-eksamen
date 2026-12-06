@@ -137,25 +137,36 @@
 
     <section class="products">
       <article class="product-text">
-        <p>find dit Pulse</p>
-        <h2>Et ur,<br />der følger dig.</h2>
-        <p>
+        <p id="p1">FIND DIT PULSE</p>
+        <h2>Et ur, der<br />følger dig.</h2>
+        <p id="p2">
           Et enkelt udtryk. Et personligt overblik. Tag Pulse med fra dagens
           første skridt til de øjeblikke, hvor du finder ro.
         </p>
-        <p>Fra 999 kr.</p>
+        <p id="p3">Fra 999 kr.</p>
         <button id="productBtn">Udforsk vores ure</button>
+        <hr />
+        <p id="p4">DIN STIL. DIN HVERDAG. DIT PULSE.</p>
       </article>
       <article class="product-image">
-        <img src="img/pulse-watch-cg.svg" alt="Pulse Watch Graphite Black" />
-        <img src="img/pulse-watch-tg.svg" alt="Pulse Watch Titanium Gray" />
-        <img src="img/pulse-watch-fg.svg" alt="Pulse Watch Forest Green" />
+        <div class="slider">
+          <img
+            src="img/pulse-watch-cg.svg"
+            alt="Pulse Watch Graphite Black"
+            class="active"
+          />
+          <img src="img/pulse-watch-tg.svg" alt="Pulse Watch Titanium Gray" />
+          <img src="img/pulse-watch-fg.svg" alt="Pulse Watch Forest Green" />
+        </div>
       </article>
     </section>
     <section class="newsletter">
       <article class="newsletter-text">
-        <p>NYHEDSBREV</p>
-        <h2>Få nyt fra Pulse</h2>
+        <p id="n1">NYHEDSBREV</p>
+        <h2>
+          Få nyt<br />
+          fra Pulse
+        </h2>
         <p>Få produktnyheder og inspiration til din træning</p>
       </article>
       <article class="mailaddress">
@@ -172,7 +183,28 @@
         </p>
       </article>
     </section>
-    <footer id="footer"></footer>
+    <footer>
+      <section class="foot-top">
+        <div>
+          <h3>PULSE</h3>
+          <p>Din rytme. Din hverdag</p>
+        </div>
+        <div>
+          <p class="foot-title">UDFORSK</p>
+          <a>Produkter</a>
+          <a>Pulse App</a>
+        </div>
+        <div>
+          <p class="foot-title">PULSE</p>
+          <a>Om Os</a>
+          <a>Kontakt</a>
+        </div>
+      </section>
+      <section class="foot-bot">
+        <p>&#169;PULSE ATHLETICS</p>
+        <p>Privatpolitik &middet; Handelspolitik</p>
+      </section>
+    </footer>
     <script src="js/script.js"></script>
   </body>
 </html>
