@@ -171,7 +171,7 @@ body {
   margin-bottom: 5%;
 }
 .hero-text button {
-  padding: 2% 8% 2% 8%;
+  padding: 3% 6% 3% 6%;
   color: black;
   background-color: var(--color-10);
   border: none;
@@ -229,7 +229,7 @@ body {
   padding: 5%;
 }
 #appBtn {
-  padding: 5% 8% 5% 8%;
+  padding: 3% 6% 3% 6%;
   color: black;
   background-color: var(--color-10);
   border: none;
@@ -294,40 +294,53 @@ body {
   justify-content: space-evenly;
 }
 
-footer {
-  background-color: white;
-  color: black;
-  padding: 20px;
-  text-align: center;
-  margin-top: 0px;
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-.social-icons {
+.newsletter {
   display: flex;
-  justify-content: right;
-  gap: 10px;
-  margin-top: 10px;
-  margin-bottom: 10px;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  background-color: var(--color-10);
+  padding: 2%;
+  color: var(--color-60);
 }
-
-footer button {
-  font-family:
-    Helvetica,
-    Neue sans-serif;
-  background-color: #ffffff;
-  color: black;
-  padding: 10px 20px;
-  border: solid 1px #000000;
-  border-radius: 5px;
-  cursor: no-drop;
+.newsletter-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
 }
-.discount {
-  background-color: #000000;
-  color: #f9f9f9;
-  position: fixed;
-  right: 1px;
-  top: 50%;
-  text-orientation: mixed;
-  writing-mode: vertical-rl;
+.mailaddress {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  i {
+    border-radius: 25px;
+    border: 1px solid var(--color-60);
+  }
+  #m1 {
+    font-size: 75%;
+  }
+}
+#mailInput {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-evenly;
+  #mailBtn {
+    background-color: var(--color-60);
+    color: var(--color-10);
+    border-radius: 25px;
+    padding: 3% 6% 3% 6%;
+    font-size: 100%;
+    border: none;
+    margin-right: 2%;
+  }
+  input[type="text"] {
+    border: 1px solid var(--color-60);
+    background-color: var(--color-10);
+    padding: 3% 6% 3% 6%;
+    border-radius: 25px;
+    margin-left: 2%;
+  }
 }
